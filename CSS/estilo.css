@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap');*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border:none;
+    outline: none;
+    font-family: 'DM Serif text', Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 50;
+    font-style: normal;
+}
+html{
+    font-size: 62.5%;
+    scroll-padding-top: 82px;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    background-color:rgb(2, 117, 133);
+    color: rgb(0, 0, 0);
+}
+header{
+    margin-top: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 9%;
+    display: flex;
+    background-color: transparent;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100; 
+}
+.logo{
+    font-size: 3rem;
+    color: rgb(197, 180, 29);
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+.logo:hover{
+    transform: scale(1.1);
+}
+
+.Biografia h1{
+    font-size: 2.5rem;
+}
+nav a{
+    font-size: 2rem;
+    color: rgb(0, 0, 0);
+    margin-left: 4rem;
+    font-weight: 400;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+nav a.active{
+    color:rgb(197, 180, 29);
+    border-bottom: 3px solid rgb(197, 180, 29);
+}
+section{
+    min-height: 100vh;
+    padding: 5rem 9% 5rem;
+}
+.Biografia{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+    background-color: rgb(2, 117, 133);
+}
+.Biografia .home-content h1{
+    font-size: 5rem;
+    font-weight: 900;
+    line-height: 2;
+}
+span{
+    color: rgb(197, 180, 29);
+}
+.Biografia-content h3{
+    font-size: 3rem;
+    font-weight: 200;
+}
+.Biografia-content p{
+    font-size: 2rem;
+}
+ .Biografia-img img{
+   position: relative;
+   width: 50vh;
+   cursor: pointer;
+   transition: 0.9s ease;
+}
+.Biografia-img img:hover{
+    transform: scale(1.1);
+}
+.Biografia .social-icons a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    background-color: transparent;
+    border: 0.2rem solid rgb(197, 180, 29);
+    border-radius: 50%;
+    margin: 3rem 1.5rem 3rem 0;
+    width: 4rem;
+    height: 4rem;
+    color:rgb(197, 180, 29);
+    transition: 0.9s ease;
+}
+ .social-icons a:hover{
+    color: rgb(2, 117, 133);
+    transform: scale(1.3) translateY(-5px);
+    background-color:rgb(197, 180, 29);
+    box-shadow: 0 0 25px rgb(197, 180, 29);
+ }
+.btn{
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: transparent;
+    border: 0.2rem solid rgb(197, 180, 29);
+   border-radius: 4rem;
+   font-size: 2rem;
+   color:rgb(197, 180, 29);
+   letter-spacing: 0.3rem;
+   font-weight: 600;
+   transition: 0.9s ease;
+   cursor: pointer;
+}
+.btn:hover{
+    color: rgb(2, 117, 133);
+    transform: scale(1.3);
+    background-color:rgb(197, 180, 29);
+    box-shadow: 0 0 25px rgb(197, 180, 29);
+}
+.typing-text{
+    font-size: 50px;
+    font-weight: 600;
+    min-width: 280px;
+}
+.typing-text span{
+    position: relative;
+}
+.typing-text span::before{
+    content: "";
+    color: rgb(197, 180, 29);
+    animation: words 20s  infinite;
+}
+.typing-text span::after{
+    content: "";
+    background-color: transparent;
+    position: absolute;
+    width: calc(100%+8px);
+    height: 100%;
+    border-left: 3px solid rgb(2, 117, 133);
+    animation: cursor 0.6s infinite;
+}
+@keyframes cursor{
+    to{
+        border-left: 3px solid rgb(197, 180, 29);
+    }
+}
+@keyframes words{
+    0%, 20%{
+        content: " Corinthiana";
+    }
+    21%, 40%{
+        content: " Futura Chef";
+    }
+    41%, 60%{
+        content: " Dedicada";
+    }
+    61%, 80%{
+        content: " Engraçada";
+    }
+    81%, 100%{
+        content: " Estudante";
+    }
+}
+@media(max-width: 995px){
+    nav{
+        position: absolute;
+        display: none;
+        top: 0;
+        right: 0;
+        border-left: 3px solid rgb(197, 180, 29);
+        border-bottom: 3px solid rgb(197, 180, 29);
+        border-bottom-left-radius: 2rem;
+        padding: 1rem;
+        background-color: rgb(197, 180, 29);
+        border-top: 0.1rem solid rgb(197, 180, 29);
+    }
+
+
+    nav.active{
+        display: block;
+    }
+nav a{
+    display: block;
+    font-size: 4rem;
+    margin: 3rem 0;
+}
+nav a:hover,
+nav a.active{
+    padding: 1rem;
+    border-bottom: 0.5rem solid rgb(197, 180, 29);
+}
+}
+@media (max-width: 1000px){
+    .Biografia{
+        gap:4rem;
+    }
+}
+@media (max-width: 995px){
+    .Biografia{
+        flex-direction: column;
+        margin: 5rem 4em;
+    }
+    .Biografia .home-content h3{
+        font-size: 5rem;
+    }
+    .home-content h1{
+        font-size: 6rem;
+    }
+    .Biografia-img img{
+        width:70vh;
+        margin-top: 4rem;
+    }
+}
+/*Ocultar o checkbox*/
+.menu-toggle{
+    display: none;
+}
+/*Icone do menu de hamburguer*/
+.menu-icon{
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    cursor: pointer;
+    z-index: 101;
+}
+.menu-icon span{
+    display: block;
+    height: 4px;
+    background-color: rgb(197, 180, 29);
+    border-radius: 2px;
+}
+/*Exibe o menuhamburguer em telas menores*/
+@media(max-width: 995px){
+    .menu-icon{
+        display: flex;
+    }
+    #menu-toggle:checked ~ nav{
+        display: block;
+}
+    }
+   .Habilidades .home-content h3{
+        font-size: 5rem;
+    }
+    .home-content h1{
+        font-size: 5rem;
+    }
+    .Habilidades-img img{
+        width:90vh;
+        margin-top: 6rem;
+    }
+.conteudo{
+    display: flex;
+    align-items: center;
+}
+
+.blocos h3{
+    font-size: 4rem;
+    margin-bottom: 2rem;
+    border-left: 5px solid rgb(197, 180, 29);
+    padding-left: 1.5rem;
+    color: rgb(197, 180, 29);
+    padding-left: 1.5rem;
+}
+.blocos p{
+    font-size: 2.5rem;
+    line-height: 2;
+    color: rgb(255, 255, 255);
+}
+h4{
+   font-size: 2.5rem;
+   border-left: 4px solid rgb(197, 180, 29);
+   padding-left: 5rem;
+    color: rgb(197, 180, 29);
+    padding-left: 2rem;
+}
+form{
+    align-items: center;
+    font-size: 2rem;
+    color: rgb(197, 180, 29);
+    align-items: center;
+}
+form input{
+    align-items: center;
+    border: 2px solid rgb(197, 180, 29);
+}
+
+
+
+ 
